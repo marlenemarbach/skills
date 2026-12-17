@@ -3,7 +3,6 @@ name: meaningful-review
 description: Adversarial, read-only code review of changes for correctness, security and maintainability. 
 argument-hint: "[PR number | branch | commit range | paths]  (default: uncommitted changes, else branch vs. base)"
 disable-model-invocation: true
-model: claude-opus-5-5
 allowed-tools: Read, Grep, Glob, Bash(git diff:*), Bash(git log:*), Bash(git show:*), Bash(git status:*), Bash(git merge-base:*), Bash(git rev-parse:*), Bash(git branch:*), Bash(git blame:*), Bash(gh pr view:*), Bash(gh pr diff:*)
 ---
 
